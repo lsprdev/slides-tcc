@@ -121,7 +121,7 @@ function SlideTitle() {
           </div>
           <div className="text-right">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Orientação
+              Orientadores
             </p>
             <p className="mt-1 text-sm text-muted-foreground">
               Prof. MSc. Fabio Longo de Moura
@@ -191,8 +191,8 @@ function SlideContext() {
       <div className="flex h-full flex-col justify-center">
         <SectionLabel>Contextualização</SectionLabel>
         <h2 className="mt-4 max-w-[60rem] font-serif text-[46px] font-semibold leading-tight tracking-tight text-balance">
-          Transformar papel manuscrito em dados confiáveis ainda é um problema
-          aberto
+          Converter respostas manuscritas em dados estruturados ainda é um
+          desafio
         </h2>
         <div className="mt-8 max-w-[58rem]">
           <BulletList items={core} size="lg" />
@@ -233,7 +233,7 @@ function SlideProblem() {
 function SlideObjectives() {
   const specifics = [
     "Criar conjunto de provas manuscritas.",
-    "Construir padrão-ouro manual das respostas esperadas.",
+    "Definir respostas de referência revisadas manualmente.",
     "Padronizar captura, envio e processamento.",
     "Integrar os dois modelos via API.",
     "Medir acurácia, JSON válido, latência, custo e revisão humana.",
@@ -254,9 +254,9 @@ function SlideObjectives() {
             </p>
           </div>
         </div>
-        <div className="w-[60%]">
+        <div className="flex w-[60%] flex-col justify-center pt-16">
           <SectionLabel>Objetivos específicos</SectionLabel>
-          <div className="mt-5 flex flex-col">
+          <div className="mt-6 flex flex-col">
             {specifics.map((s, i) => (
               <div
                 key={s}
@@ -283,8 +283,8 @@ function SlideTheory() {
     {
       text: (
         <>
-          <span className="font-semibold">Documentos manuscritos:</span> variação
-          de escrita, câmera, iluminação e layout.
+          <span className="font-semibold">Documentos manuscritos:</span>{" "}
+          variação de escrita, câmera, iluminação e layout.
         </>
       ),
       citation: "Plamondon & Srihari, 2000; Rassul et al., 2025",
@@ -311,7 +311,9 @@ function SlideTheory() {
     {
       text: (
         <>
-          <span className="font-semibold">Modelos abertos x proprietários:</span>{" "}
+          <span className="font-semibold">
+            Modelos abertos x proprietários:
+          </span>{" "}
           diferem em custo, controle, transparência e desempenho.
         </>
       ),
@@ -320,7 +322,9 @@ function SlideTheory() {
     {
       text: (
         <>
-          <span className="font-semibold">Saída estruturada e validação humana:</span>{" "}
+          <span className="font-semibold">
+            Saída estruturada e validação humana:
+          </span>{" "}
           JSON validável e revisão de casos ambíguos.
         </>
       ),
@@ -397,8 +401,8 @@ function SlideRelated() {
       text: (
         <>
           <span className="font-semibold">
-            Minha Prova / Avalia / Sistema para Geração e Correção Automática
-            de Provas:
+            Minha Prova / Avalia / Sistema para Geração e Correção Automática de
+            Provas:
           </span>{" "}
           automação educacional, OCR, IA e geração/correção de provas.
         </>
@@ -432,7 +436,7 @@ function SlideRelated() {
       <div className="flex h-full flex-col justify-center">
         <SectionLabel>Estado da arte</SectionLabel>
         <h2 className="mt-4 max-w-[64rem] font-serif text-[44px] font-semibold leading-tight tracking-tight">
-          O que já existe — e onde este trabalho se diferencia
+          Estado da arte e diferencial deste trabalho
         </h2>
         <div className="mt-8 max-w-[68rem]">
           <CitedBulletList items={points} columns={2} compact />
@@ -450,7 +454,7 @@ function SlideMethodology() {
     "Metodologia baseada em Design Science Research.",
     "Artefato: app móvel, backend, integração com modelos, banco e validação.",
     "Mesmo conjunto de provas para ambos os modelos.",
-    "Comparação contra padrão-ouro manual das respostas esperadas.",
+    "Comparação contra respostas de referência revisadas manualmente.",
     "Análise dos erros e dos trade-offs técnicos.",
   ];
   return (
@@ -506,11 +510,7 @@ function SlideContract() {
     "Ambiguidades visuais, erros e necessidade de revisão.",
   ];
   return (
-    <SlideFrame
-      index={9}
-      total={TOTAL}
-      kicker="10. Contrato de saída"
-    >
+    <SlideFrame index={9} total={TOTAL} kicker="10. Contrato de saída">
       <div className="flex h-full gap-12">
         <div className="flex w-[38%] flex-col justify-center">
           <div className="flex items-center gap-3">
@@ -630,11 +630,7 @@ function SlideComparison() {
     "Tipos de erro",
   ];
   return (
-    <SlideFrame
-      index={11}
-      total={TOTAL}
-      kicker="12. Tabela comparativa"
-    >
+    <SlideFrame index={11} total={TOTAL} kicker="12. Tabela comparativa">
       <div className="flex h-full flex-col">
         <SectionLabel>Instrumento de comparação</SectionLabel>
         <h2 className="mt-3 font-serif text-4xl font-semibold tracking-tight">
